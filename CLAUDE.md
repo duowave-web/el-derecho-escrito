@@ -7334,8 +7334,10 @@ en otro con un «no tenemos acceso».
 
 ## El crédito del pie
 
-`«Desarrollado por DuoWave»`, lo último del pie en **las seis páginas a mano, el
-404 y la plantilla del artículo**.
+`«Diseño y desarrollo: DuoWave»`, lo último del pie en **las seis páginas a
+mano, el 404 y la plantilla del artículo**. Son las mismas palabras que lleva el
+pie de la web del CGE-ES: una marca que se lee distinta en cada sitio no es una
+marca. Si se cambia aquí, hay que cambiarla allí.
 
 > ⚠️ **TRES DECISIONES DEL ENLACE QUE SON DE POSICIONAMIENTO, NO DE DISEÑO**, y
 > que es fácil «arreglar» sin saber lo que se toca:
@@ -7347,7 +7349,7 @@ en otro con un «no tenemos acceso».
 > | **el texto es la marca** | un ancla con palabras clave en el pie de todas las páginas es el patrón que los buscadores penalizan |
 >
 > ⚠️ **Y SOLO «DuoWave» VA DENTRO DEL `<a>`**, no la frase entera: si se enlaza
-> «Desarrollado por DuoWave» completo, el texto del ancla pasa a ser esa frase.
+> «Diseño y desarrollo: DuoWave» completo, el texto del ancla pasa a ser esa frase.
 
 > ⚠️ **EL 0,55 DE OPACIDAD ES UN SUELO DE CONTRASTE, NO UN VALOR ELEGIDO.**
 > Estuvo en 0,45 —que es lo que pedía el encargo, «que no destaque»— y **no

@@ -6130,11 +6130,14 @@ body:has(.progreso) .cabecera {
 
 /* ---- El crédito de autoría -------------------------------------------- */
 
-/* «Desarrollado por DuoWave», lo último del pie y lo más callado de la página.
+/* «Diseño y desarrollo: DuoWave», lo último del pie y lo más callado de la
+   página. Es la misma firma, con las mismas palabras, que lleva el pie de la
+   web del CGE-ES: una marca que se lee distinta en cada sitio no es una marca.
 
-   Baja de los 13 px del pie a 12 y del 0,65 de blanco al 0,45, así que queda
+   Baja de los 13 px del pie a 12 y del 0,65 de blanco al 0,55, así que queda
    por debajo del aviso legal que tiene encima: es un crédito, no una pieza de
-   navegación, y no debe competir con nada.
+   navegación, y no debe competir con nada. El 0,55 no es casual —viene del
+   suelo de contraste que se razona más abajo—.
 
    ⚠️ EL ENLACE TIENE QUE SER NORMAL, y aquí se juntan tres decisiones que son
    de posicionamiento y no de diseño:
@@ -6148,8 +6151,8 @@ body:has(.progreso) .cabecera {
        el patrón que los buscadores penalizan, y de paso empeora la página.
 
    ⚠️ Y HAY QUE DEJAR SOLO «DuoWave» DENTRO DEL <a>, no la frase entera: si se
-   enlaza «Desarrollado por DuoWave» completo, el texto del ancla pasa a ser esa
-   frase.
+   enlaza «Diseño y desarrollo: DuoWave» completo, el texto del ancla pasa a ser
+   esa frase.
 
    ⚠️ EL 0,55 ES UN SUELO DE CONTRASTE, NO UN VALOR ELEGIDO A OJO. Estuvo en
    0,45, que es lo que pedía el encargo —«que no destaque»— y **no llega a AA**:
